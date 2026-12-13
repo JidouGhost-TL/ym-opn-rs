@@ -1,0 +1,22 @@
+[package]
+name = "ym-opn"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["The pc98kit Authors"]
+description = "Pure Rust, zero-dependency, no_std model of the Yamaha YM2203 (OPN) and YM2608 (OPNA) sound chips: 4-operator FM synthesis, SSG, timers, and ADPCM-A/B"
+readme = "README.md"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/JidouGhost-TL/ym-opn-rs"
+homepage = "https://github.com/JidouGhost-TL/ym-opn-rs"
+keywords = ["ym2203", "ym2608", "opn", "opna", "synthesizer"]
+categories = ["multimedia::audio", "emulators", "no-std"]
+
+[dependencies]
+
+[features]
+default = ["std"]
+std = ["alloc"]
+alloc = []
+
+[dev-dependencies]
